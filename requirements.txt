@@ -1,4 +1,2 @@
-requests
-pytz
 flask
-gunicorn
+requests
